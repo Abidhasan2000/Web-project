@@ -3,7 +3,7 @@
 A front-end clone of the UltraEdit download page, built with **HTML and CSS** to practice layout, spacing and pixel-focused design.
 
 ## Run locally
-Open `aaaaa.html` in your browser — no build step needed.
+Open `index.html` in your browser — no build step needed.
 
 ## Author
 Md Abid Hasan — [GitHub](https://github.com/Abidhasan2000)
